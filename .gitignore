@@ -1,2 +1,5 @@
 .env
 /node_modules
+.postaman
+postman
+resources.yaml 

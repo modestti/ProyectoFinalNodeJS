@@ -9,9 +9,9 @@ import { getFirestore } from 'firebase/firestore';
 const firebaseConfig = {
     apiKey: process.env.apiKey,
     authDomain: process.env.authDomain,
-    projectId: "back-node-c56b7",
+    projectId: "tomas-64b41",
     storageBucket: process.env.storageBucket,
-    messagingSenderId: "795466829073",
+    messagingSenderId: "480839187246",
     appId: process.env.appId
 };
 
